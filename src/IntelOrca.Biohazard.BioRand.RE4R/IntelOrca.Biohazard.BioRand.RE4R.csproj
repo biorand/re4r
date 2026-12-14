@@ -6,7 +6,7 @@
   </PropertyGroup>
   <ItemGroup>
     <PackageReference Include="IntelOrca.Biohazard.REE" Version="1.4.2" />
-    <PackageReference Include="IntelOrca.Biohazard.BioRand.Common" Version="1.5.6" />
+    <PackageReference Include="IntelOrca.Biohazard.BioRand.Common" Version="1.6.4" />
     <PackageReference Include="IntelOrca.Biohazard.BioRand.REE" Version="1.5.6" />
     <PackageReference Include="RectangleBinPacking" Version="1.0.2" />
   </ItemGroup>
