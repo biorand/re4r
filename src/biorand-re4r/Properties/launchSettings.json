@@ -30,7 +30,7 @@
     },
     "agent": {
       "commandName": "Project",
-      "commandLineArgs": "agent https://beta-api.biorand.net -k 2wbhTK38nQxp2HTU5AAoaaho8YNobErH -i ..\\biorand-re4r_v6.pak;..\\biorand-re4r_v4.pak",
+      "commandLineArgs": "agent https://beta-api.biorand.net -i ..\\biorand-re4r_v6.pak;..\\biorand-re4r_v4.pak",
       "workingDirectory": "C:\\Users\\Ted\\.biorand\\logs"
     },
     "mod": {

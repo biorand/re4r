@@ -224,7 +224,7 @@ namespace IntelOrca.Biohazard.BioRand.RE4R.Modifiers
             }
         }
 
-        private void AddFlagTrigger(Area area, SceneHierachyPath hier, Guid[] requiredFlags, Guid flagSet)
+        private void AddFlagTrigger(Area area, SceneHierarchyPath hier, Guid[] requiredFlags, Guid flagSet)
         {
             var repo = area.Randomizer.FileRepository.TypeRepository;
             var contextId = area.Randomizer.FlagService.AllocateContextId(1, 1);
@@ -242,7 +242,7 @@ namespace IntelOrca.Biohazard.BioRand.RE4R.Modifiers
             area.GimmickSaveData.AddBasic("", contextId);
         }
 
-        private void AddAreaTrigger(Area area, SceneHierachyPath hier, Guid[] requiredFlags, Vector3 position, float radius, Guid flagSet)
+        private void AddAreaTrigger(Area area, SceneHierarchyPath hier, Guid[] requiredFlags, Vector3 position, float radius, Guid flagSet)
         {
             var repo = area.Randomizer.FileRepository.TypeRepository;
             var contextId = area.Randomizer.FlagService.AllocateContextId(1, 1);
