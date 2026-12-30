@@ -1,3 +1,6 @@
 [submodule "src/rsztool"]
 	path = src/rsztool
 	url = https://github.com/IntelOrca/RszTool.git
+[submodule "src/IntelOrca.Biohazard.BioRand.RE4R/data/lua/shared"]
+	path = src/IntelOrca.Biohazard.BioRand.RE4R/data/lua/shared
+	url = https://github.com/biorand/biorand-trainer.git
