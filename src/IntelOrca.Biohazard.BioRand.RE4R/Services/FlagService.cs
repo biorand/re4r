@@ -68,7 +68,12 @@ namespace IntelOrca.Biohazard.BioRand.RE4R.Services
                 {
                     Guid = flagGuid,
                     Name = $"BioRand_{flagIndex:00000}",
-                    TypeVal = 2
+                    TypeVal = 2,
+
+                    // Build only writes a value for variables that have an offset, any non-zero
+                    // offset will do as the real one is calculated when the file is written.
+                    ValueData = new byte[sizeof(float)],
+                    ValueOffset = 1
                 });
                 flagIndex++;
                 if (flagIndex >= 100000)
