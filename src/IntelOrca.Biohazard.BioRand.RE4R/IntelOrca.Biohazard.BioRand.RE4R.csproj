@@ -11,7 +11,8 @@
     <PackageReference Include="RectangleBinPacking" Version="1.0.2" />
   </ItemGroup>
   <ItemGroup>
-    <EmbeddedResource Include="data/**/*" />
+    <EmbeddedResource Include="data/**/*" Exclude="data/lua/shared/**/*" />
+    <EmbeddedResource Include="data/lua/shared/*.lua" WithCulture="false" />
   </ItemGroup>
   <Target Name="SetSourceRevisionId" BeforeTargets="InitializeSourceControlInformation">
     <Exec Command="git describe --long --always --exclude=* --abbrev=7" ConsoleToMSBuild="True" IgnoreExitCode="False">

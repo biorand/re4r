@@ -1,3 +1,4 @@
+using System.Collections.Immutable;
 using System.Linq;
 using IntelOrca.Biohazard.BioRand.RE4R.Services;
 using IntelOrca.Biohazard.BioRand.REE;
@@ -52,6 +53,28 @@ namespace IntelOrca.Biohazard.BioRand.RE4R
         {
             builder.ScreenshotFileName = "pic.jpg";
             builder.ScreenshotFileContent = EmbeddedData.GetFile("modimage.jpg");
+        }
+
+        internal const string DevLuaPath = "reframework/autorun/biorand_dev.lua";
+        internal const string TrainerLuaPath = "reframework/autorun/biorand_trainer.lua";
+
+        internal bool DebugArtifacts => Beta || IsDebugBuild;
+
+#if DEBUG
+        private const bool IsDebugBuild = true;
+#else
+        private const bool IsDebugBuild = false;
+#endif
+
+        protected override ImmutableDictionary<string, byte[]> GetAdditionalFiles()
+        {
+            var result = base.GetAdditionalFiles().ToBuilder();
+            if (DebugArtifacts)
+            {
+                result[DevLuaPath] = EmbeddedData.GetFile("lua.shared.biorand_dev.lua");
+                result[TrainerLuaPath] = EmbeddedData.GetFile("lua.shared.biorand_trainer.lua");
+            }
+            return result.ToImmutable();
         }
 
         protected override string Instructions =>
